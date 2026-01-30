@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Products - HawkAerosystem</title>
+  <meta name="description" content="Explore our range of agricultural drones for precision farming.">
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../product.css">
+  <style>
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .product-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+    .product-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .product-card-content {
+      padding: 20px;
+    }
+    .product-card h3 {
+      margin: 0 0 10px;
+      color: #2563eb;
+    }
+    .product-card p {
+      margin: 0 0 15px;
+      color: #666;
+    }
+    .product-card a {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+    .product-card a:hover {
+      background: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Our Agricultural Drone Products</h1>
+    <p>Choose the perfect drone for your farming needs</p>
+  </header>
+
+  <main>
+    <div class="products-grid">
+      <div class="product-card">
+        <img src="../pics/drone4.webp" alt="Agri-Hawk Drone 10" />
+        <div class="product-card-content">
+          <h3>Agri-Hawk Drone 10</h3>
+          <p>A powerful 10L agricultural drone built for precision spraying.</p>
+          <a href="p1">Learn More</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="../pics/drone1.avif" alt="Agri-Hawk Drone 30" />
+        <div class="product-card-content">
+          <h3>Agri-Hawk Drone 30</h3>
+          <p>Advanced 30L capacity drone for larger field operations.</p>
+          <a href="p2">Learn More</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="../pics/drone2.webp" alt="Agri-Hawk Drone 50" />
+        <div class="product-card-content">
+          <h3>Agri-Hawk Drone 50</h3>
+          <p>50L payload capacity for extensive agricultural applications.</p>
+          <a href="p3">Learn More</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="../pics/drone3.webp" alt="Agri-Hawk Drone 100" />
+        <div class="product-card-content">
+          <h3>Agri-Hawk Drone 100</h3>
+          <p>100L high-capacity drone for maximum efficiency in large-scale farming.</p>
+          <a href="p4">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 HawkAerosystem. All rights reserved.</p>
+  </footer>
+</body>
+</html>
